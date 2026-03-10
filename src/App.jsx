@@ -2,6 +2,8 @@ import { useState, useEffect } from "react"
 import { NewTodoForm } from "./NewTodoForm"
 import { TodoList } from "./TodoList"
 
+
+
 function App() {
   const [todos, setTodos] = useState(() => {
     const localValue = localStorage.getItem("ITEMS")
@@ -20,6 +22,9 @@ function App() {
     ])
   }
 
+
+
+  
   function toggleTodo(id, completed) {
     setTodos((currentTodos) =>
       currentTodos.map((todo) =>
@@ -27,6 +32,9 @@ function App() {
       )
     )
   }
+
+
+
 
   function deleteTodo(id) {
     setTodos((currentTodos) => currentTodos.filter((todo) => todo.id !== id))
